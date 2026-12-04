@@ -4457,5 +4457,18 @@
     "start_date_local": "2026-11-28T12:05:26Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 9725.3,
+    "elevation_gain": 746.0,
+    "id": "21225618617",
+    "moving_time": 3617.0,
+    "name": "Zwift - Giza",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T12:57:36Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
