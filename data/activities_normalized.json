@@ -4470,5 +4470,18 @@
     "start_date_local": "2026-12-04T12:57:36Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 9643.7,
+    "elevation_gain": 733.0,
+    "id": "21298732272",
+    "moving_time": 3603.0,
+    "name": "Zwift - Hang Ten",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T16:09:47Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
