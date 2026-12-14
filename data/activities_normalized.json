@@ -4483,5 +4483,18 @@
     "start_date_local": "2026-12-10T16:09:47Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 2944.2,
+    "elevation_gain": 52.0,
+    "id": "21330953370",
+    "moving_time": 2914.0,
+    "name": "Lunch Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-13T12:12:08Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
