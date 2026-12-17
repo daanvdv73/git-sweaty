@@ -4496,5 +4496,18 @@
     "start_date_local": "2026-12-13T12:12:08Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 30311.9,
+    "elevation_gain": 463.0,
+    "id": "21367595263",
+    "moving_time": 3758.0,
+    "name": "Zwift - Halvfems",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T15:59:27Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
