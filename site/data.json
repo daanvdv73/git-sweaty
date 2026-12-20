@@ -3122,6 +3122,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21367595263",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 14,
+      "name": "Zwift - Welcome Workout",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21398912606",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6025,6 +6034,15 @@
           "distance": 30311.9,
           "elevation_gain": 463.0,
           "moving_time": 3758.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21398912606"
+          ],
+          "count": 1,
+          "distance": 23641.2,
+          "elevation_gain": 282.0,
+          "moving_time": 3114.0
         }
       },
       "Walk": {
@@ -6069,7 +6087,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T03:54:25.705475+00:00",
+  "generated_at": "2026-12-20T03:42:39.208064+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48779016",
   "repo": "daanvdv73/git-sweaty",
