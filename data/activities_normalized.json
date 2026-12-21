@@ -4522,5 +4522,18 @@
     "start_date_local": "2026-12-19T14:00:01Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 22771.1,
+    "elevation_gain": 421.0,
+    "id": "21410071045",
+    "moving_time": 3307.0,
+    "name": "Zwift - Introductory Intervals",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T13:36:21Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

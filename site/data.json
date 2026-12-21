@@ -3131,6 +3131,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21398912606",
       "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 13,
+      "name": "Zwift - Introductory Intervals",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21410071045",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6043,6 +6052,15 @@
           "distance": 23641.2,
           "elevation_gain": 282.0,
           "moving_time": 3114.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21410071045"
+          ],
+          "count": 1,
+          "distance": 22771.1,
+          "elevation_gain": 421.0,
+          "moving_time": 3307.0
         }
       },
       "Walk": {
@@ -6087,7 +6105,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T03:42:39.208064+00:00",
+  "generated_at": "2026-12-21T03:59:59.227198+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48779016",
   "repo": "daanvdv73/git-sweaty",
