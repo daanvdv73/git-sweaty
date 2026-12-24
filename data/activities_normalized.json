@@ -4548,5 +4548,18 @@
     "start_date_local": "2026-12-21T14:58:17Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 50347.9,
+    "elevation_gain": 506.0,
+    "id": "21443991557",
+    "moving_time": 5912.0,
+    "name": "Zwift - The Long Ride - Spiked Base",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-23T13:49:45Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
