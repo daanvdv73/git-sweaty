@@ -4561,5 +4561,18 @@
     "start_date_local": "2026-12-23T13:49:45Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 25878.3,
+    "elevation_gain": 296.0,
+    "id": "21474800896",
+    "moving_time": 3020.0,
+    "name": "Zwift - Long Tempo Intervals",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-26T15:22:49Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
