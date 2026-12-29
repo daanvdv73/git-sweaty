@@ -3167,6 +3167,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21474800896",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 11,
+      "name": "Zwift - The Long Ride - Spiked Base Progressive VO2",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21495839192",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6115,6 +6124,15 @@
           "distance": 25878.3,
           "elevation_gain": 296.0,
           "moving_time": 3020.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21495839192"
+          ],
+          "count": 1,
+          "distance": 68282.0,
+          "elevation_gain": 620.0,
+          "moving_time": 7603.0
         }
       },
       "Walk": {
@@ -6159,7 +6177,7 @@
       }
     }
   },
-  "generated_at": "2026-12-28T04:51:09.143347+00:00",
+  "generated_at": "2026-12-29T05:57:57.275708+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48779016",
   "repo": "daanvdv73/git-sweaty",
